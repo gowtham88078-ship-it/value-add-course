@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyPj9BoGYsHJ+AU7lhI/GWEE",
+      "authorship_tag": "ABX9TyOvZfprTtk+/O0q6t5Tr1Ku",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -29,37 +29,37 @@
     {
       "cell_type": "code",
       "source": [
-        "marks = {\"Arun\": 85,\"Bala\": 90,\"Charan\": 75,\"Divya\": 95}\n",
+        "student_ids = {101, 102, 103, 101, 104, 102, 105}\n",
+        "print(\"Student IDs:\", student_ids)\n",
+        "print(\"Number of Unique Student IDs:\", len(student_ids))\n",
         "\n",
-        "print(\"Student Names:\", list(marks.keys()))\n",
-        "print(\"Marks:\", list(marks.values()))\n",
-        "ts = len(marks)\n",
-        "print(\"Total Number of Students:\", ts)\n",
-        "\n",
-        "top_s= max(marks, key=marks.get)\n",
-        "print(\"Student with Highest Mark:\", top_s, \"-\", marks[top_s])\n",
-        "\n",
-        "averagemark = sum(marks.values()) / total_s\n",
-        "print(\"Average Mark:\", averagemark)"
+        "student_ids.add(106)\n",
+        "print(\"After adding 106:\", student_ids)\n",
+        "student_ids.remove(102)\n",
+        "print(\"After removing 102:\", student_ids)\n",
+        "if 103 in student_ids:\n",
+        "    print(\"ID 103 exists in the set.\")\n",
+        "else:\n",
+        "    print(\"ID 103 does not exist in the set.\")"
       ],
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
         "id": "I9HFG1bKkDZs",
-        "outputId": "b0e76621-5bcb-4f31-816b-6a5bc2f66ffb"
+        "outputId": "880647a8-0205-4285-f4c0-638c575eaa94"
       },
-      "execution_count": 1,
+      "execution_count": 2,
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "Student Names: ['Arun', 'Bala', 'Charan', 'Divya']\n",
-            "Marks: [85, 90, 75, 95]\n",
-            "Total Number of Students: 4\n",
-            "Student with Highest Mark: Divya - 95\n",
-            "Average Mark: 86.25\n"
+            "Student IDs: {101, 102, 103, 104, 105}\n",
+            "Number of Unique Student IDs: 5\n",
+            "After adding 106: {101, 102, 103, 104, 105, 106}\n",
+            "After removing 102: {101, 103, 104, 105, 106}\n",
+            "ID 103 exists in the set.\n"
           ]
         }
       ]
